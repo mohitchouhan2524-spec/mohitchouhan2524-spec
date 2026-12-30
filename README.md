@@ -1,16 +1,23 @@
-## Hi there 👋
+### Python Backend & Applied AI Developer
 
-<!--
-**mohitchouhan2524-spec/mohitchouhan2524-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergraduate interested in building practical AI-powered applications and backend systems that solve real-world problems.
 
-Here are some ideas to get you started:
+**What I work with**
+- Languages: Python, C++, SQL
+- Backend: FastAPI, REST APIs
+- AI/ML: Scikit-learn, RAG, LLMs, Embeddings
+- Databases: PostgreSQL, Supabase, SQLite, Elasticsearch
+- Tools: Docker, Git, GitHub Actions, Streamlit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured Projects:
+- [Hybrid-RAG Document Intelligence](https://github.com/mohitchouhan2524-spec/Document-Intelligence)
+- [Credit Scoring Model](https://github.com/mohitchouhan2524-spec/Credit-Scoring-Model)
+
+**Currently interested in**
+- Python backend development
+- Applied AI and LLM applications
+- RAG systems and intelligent automation
+- Collaborating on practical software projects
+
+
+[GitHub](https://github.com/mohitchouhan2524-spec)
